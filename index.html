@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CLUBICLES - Business Model Canvas</title>
+<style>
+  :root{--bg:#0b0b0b;--card:#151515;--soft:#202020;--text:#f4f4f4;--muted:#b8b8b8;--accent:#ff6900;--line:#303030;--green:#2ecc71;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#070707,#151515);color:var(--text);line-height:1.45;}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 18px 60px}
+  .top{border:1px solid var(--line);background:linear-gradient(135deg,#111,#1b1b1b);border-radius:24px;padding:28px;margin-bottom:18px;}
+  .eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+  h1{font-size:42px;line-height:1.05;margin:0 0 12px}.sub{max-width:900px;color:#d6d6d6;font-size:18px;margin:0}
+  .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid rgba(255,255,255,.15);border-radius:999px;padding:8px 12px;color:#e7e7e7;font-size:13px;background:rgba(255,255,255,.04)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}button,a.btn{appearance:none;border:0;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer;text-decoration:none;font-size:14px}button{background:var(--accent);color:#111}a.btn{background:#fff;color:#111}
+  .usp-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}.usp{border:1px solid rgba(255,105,0,.38);background:rgba(255,105,0,.09);border-radius:16px;padding:13px}.usp b{display:block;color:#fff;margin-bottom:4px;font-size:14px}.usp span{color:#d7d7d7;font-size:13px}
+  .canvas{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}.box{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:18px;padding:18px;min-height:210px}.box h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}.box ul{margin:0;padding-left:18px}.box li{margin:0 0 8px;color:#e8e8e8;font-size:14px}.box strong{color:#fff}.wide2{grid-column:span 2}.wide3{grid-column:span 3}.full{grid-column:1/-1}.value{background:linear-gradient(135deg,rgba(255,105,0,.18),rgba(255,255,255,.04));border-color:rgba(255,105,0,.45)}.highlight-box{border-color:rgba(255,105,0,.65)!important;background:linear-gradient(135deg,rgba(255,105,0,.16),rgba(255,255,255,.04))!important}
+  .bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.money{color:var(--green);font-weight:800}.note{margin-top:18px;border-left:4px solid var(--accent);background:rgba(255,105,0,.08);border-radius:0 16px 16px 0;padding:14px 16px;color:#ededed}.footer{margin-top:22px;color:#888;font-size:12px;text-align:center}
+  @media(max-width:900px){h1{font-size:32px}.canvas{grid-template-columns:1fr}.wide2,.wide3,.full{grid-column:auto}.bottom-grid{grid-template-columns:1fr}.top{padding:22px}.usp-strip{grid-template-columns:1fr}}
+  @media print{body{background:#fff;color:#111}.wrap{max-width:none;padding:0}.top,.box{background:#fff;color:#111;border-color:#ccc;box-shadow:none}.box h2,.eyebrow{color:#d35400}.box li,.sub,.pill,.note{color:#111}.pill{border-color:#aaa;background:#fff}.actions{display:none}.usp-strip{grid-template-columns:repeat(4,1fr)}.usp{background:#fff;border-color:#d35400}.usp b,.usp span{color:#111}@page{size:A4 landscape;margin:12mm}}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="top">
+      <div class="eyebrow">Business Model Canvas</div>
+      <h1>CLUBICLES</h1>
+      <p class="sub">A hyperlocal micro-coworking platform that converts underused neighborhood spaces into quiet, affordable, bookable workspaces — supported by CLUBICLES.club, a free organized communicator for members.</p>
+      <div class="meta">
+        <span class="pill">Category: Construction Tech</span>
+        <span class="pill">Secondary: Sustainable Built Environment</span>
+        <span class="pill">Wedge: 15-minute workspace</span>
+        <span class="pill">Model: Asset-light aggregation</span>
+        <span class="pill">GTM: Hyperlocal QR-first</span>
+      </div>
+      <div class="actions"><button onclick="window.print()">Download / Save as PDF</button></div>
+      <div class="usp-strip">
+        <div class="usp"><b>15-minute workspace</b><span>Walkable or short-ride access near home.</span></div>
+        <div class="usp"><b>Hyperlocal-first GTM</b><span>QR codes, local placements, and high-footfall zones before paid ads.</span></div>
+        <div class="usp"><b>CLUBICLES.club</b><span>Free organized communicator for members and local productivity communities.</span></div>
+        <div class="usp"><b>Idle-space monetization</b><span>Turns cafés, halls, offices, and training rooms into productive inventory.</span></div>
+      </div>
+    </section>
+
+    <section class="canvas">
+      <div class="box"><h2>Key Partners</h2><ul><li>Idle-space owners: cafés, small offices, apartment halls, training centers</li><li>Internet and captive-portal vendors</li><li>Payment gateway partners</li><li>Local community managers and host operators</li><li>Real-estate brokers and facility partners</li></ul></div>
+      <div class="box"><h2>Key Activities</h2><ul><li>Onboard and verify micro-workspaces</li><li>Standardize workspace quality and access rules</li><li>Enable discovery, booking, payment, and settlement</li><li>Build member engagement through CLUBICLES.club</li><li>Track demand, repeat usage, and host performance</li></ul></div>
+      <div class="box value"><h2>Value Proposition</h2><ul><li><strong>For users:</strong> quiet, affordable, nearby workspaces within easy reach.</li><li><strong>For hosts:</strong> monetize idle real estate without heavy new capex.</li><li><strong>For members:</strong> access a productive local network, not just a desk.</li><li><strong>Core promise:</strong> when productivity hits, a CLUBICLES space should be nearby.</li></ul></div>
+      <div class="box"><h2>Customer Relationships</h2><ul><li>Self-serve booking and profile creation</li><li>Member communication via CLUBICLES.club</li><li>Local community engagement and referrals</li><li>Trust through reviews, standards, and verified spaces</li><li>Founder-led onboarding in early clusters</li></ul></div>
+      <div class="box"><h2>Customer Segments</h2><ul><li>Returning NRIs</li><li>Entrepreneurs and solo founders</li><li>Remote workers and freelancers</li><li>Students and exam aspirants</li><li>Gen-Z builders and creators</li><li>Consultants and gig professionals</li><li>Apartment and community residents</li></ul></div>
+
+      <div class="box wide2"><h2>Key Resources</h2><ul><li>CLUBICLES brand and founder-led execution</li><li>CLUBICLES.club community and communication layer</li><li>Host network and local supply relationships</li><li>Booking, payment, and settlement technology</li><li>Workspace standards, SOPs, and trust layer</li><li>Local demand data and micro-cluster intelligence</li></ul></div>
+      <div class="box wide3 highlight-box"><h2>Channels</h2><ul><li><strong>Primary channel:</strong> local QR codes placed inside high-footfall areas — cafés, apartments, colleges, clinics, salons, gyms, shops, and offices.</li><li><strong>Hyperlocal activation:</strong> pin-code campaigns, resident-community notices, WhatsApp referrals, and founder-led F11 pilots.</li><li><strong>CLUBICLES.club:</strong> free organized communicator for members, local groups, workspace updates, and productive networking.</li><li><strong>CLUBICLES.com:</strong> discovery, booking, payments, host listings, and space availability.</li><li><strong>Second option:</strong> Instagram reels, Facebook, Google, and digital campaigns only after local proof is visible.</li><li><strong>Positioning:</strong> CLUBICLES is a hyperlocal 15-minute workspace solution, unlike competitors that mainly depend on broad city-level discovery.</li></ul></div>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="box"><h2>Cost Structure</h2><ul><li>Product development and platform maintenance</li><li>Technical hire and marketing hire</li><li>Host onboarding and field operations</li><li>Cloud, payment, communication, and infrastructure tools</li><li>Legal, finance, compliance, and documentation</li><li>Pilot deployment, branding, and local GTM</li></ul></div>
+      <div class="box"><h2>Revenue Streams</h2><ul><li><span class="money">Host onboarding fee</span> for space activation</li><li><span class="money">Booking commission</span> on workspace transactions</li><li><span class="money">Membership/subscription</span> for premium user or host features</li><li><span class="money">Featured listings</span> and local promotion packages</li><li><span class="money">Captive portal / Wi-Fi software add-ons</span> for selected hosts</li><li><span class="money">Managed F11 model</span> where unit economics are proven</li></ul></div>
+    </section>
+
+    <div class="note"><strong>One-line summary:</strong> CLUBICLES creates a hyperlocal 15-minute workspace network by combining idle real estate, local QR-led discovery, digital booking, secure access, and CLUBICLES.club — a free organized communicator for productive members.</div>
+    <div class="footer">CLUBICLES LLP · Business Model Canvas · Prepared for accelerator / grant / investor submission</div>
+  </main>
+</body>
+</html>
